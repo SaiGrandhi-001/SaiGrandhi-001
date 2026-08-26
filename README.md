@@ -30,10 +30,11 @@
 
 - 🔭 Working as an **Application Support Engineer**, ensuring smooth, reliable operation of business-critical applications.
 - 🛠️ Skilled at **incident management**, **root cause analysis**, and **cross-team troubleshooting** under time pressure.
-- 🐧 Comfortable navigating **Linux environments**, logs, and databases to diagnose issues quickly.
+- 🐧 Comfortable navigating **Linux systems** and **shell scripting** to diagnose issues quickly.
+- 🗄️ Strong grounding in **databases** — MySQL, Microsoft SQL Server, and PL/SQL — for data-level debugging.
+- ☁️ Working knowledge of **AWS**, **Docker**, **Kubernetes**, and **Terraform** for supporting cloud-hosted applications.
 - 📈 Believe in **proactive monitoring** — catching problems before users ever notice them.
-- 🌱 Currently expanding into **DevOps practices**, **cloud (AWS)**, and **system design** to build a stronger end-to-end perspective.
-- 🤝 Open to collaborating on **automation tools, monitoring dashboards, and support tooling** that make operations smoother.
+- 🌱 Currently expanding into **AI-assisted workflows**, **AWS**, and **DevOps & SRE practices** to build a stronger end-to-end perspective.
 - 📍 Based in **India**.
 
 <br clear="right"/>
@@ -45,7 +46,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,react,nextjs,nodejs,express,mongodb,mysql,git,github,vscode,docker,linux,postman&theme=dark&perline=9" />
+<img src="https://skillicons.dev/icons?i=html,css,js,linux,bash,java,python,aws,terraform,kubernetes,docker,mysql,git,github,gitlab,vscode,idea,postman&theme=dark&perline=9" />
 
 </div>
 
@@ -53,14 +54,13 @@
 
 <div align="center">
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-062C3D?style=for-the-badge&logo=servicenow&logoColor=62D84E)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
 
@@ -108,7 +108,7 @@
 ### 🎫 Incident Tracking & Escalation Tool
 A lightweight ticketing utility to log, prioritize, and escalate production incidents with SLA tracking.
 
-**Stack:** `Node.js` `MongoDB` `Express.js` `React`
+**Stack:** `Java` `MySQL` `Git` `Postman`
 
 <div align="center">
 
@@ -123,7 +123,7 @@ A lightweight ticketing utility to log, prioritize, and escalate production inci
 ### 📊 Application Health Dashboard
 Real-time dashboard consolidating logs, uptime, and error rates for quick triage during incidents.
 
-**Stack:** `Grafana` `Node.js` `MySQL` `Linux`
+**Stack:** `Grafana` `Python` `MS SQL Server` `Linux`
 
 <div align="center">
 
@@ -138,7 +138,7 @@ Real-time dashboard consolidating logs, uptime, and error rates for quick triage
 ### 🔍 Log Analysis & Alerting Utility
 A script-based tool that parses application logs, flags anomalies, and sends real-time alerts to reduce MTTR.
 
-**Stack:** `Node.js` `Docker` `Linux` `Postman`
+**Stack:** `Python` `Bash` `Docker` `Linux`
 
 <div align="center">
 
@@ -161,10 +161,8 @@ A script-based tool that parses application logs, flags anomalies, and sends rea
 <div align="center">
 
 ![AI](https://img.shields.io/badge/Artificial%20Intelligence-38bdf8?style=for-the-badge&logo=openai&logoColor=white)
-![System Design](https://img.shields.io/badge/System%20Design-8b5cf6?style=for-the-badge&logo=architecture&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![DevOps](https://img.shields.io/badge/DevOps-22c55e?style=for-the-badge&logo=gitops&logoColor=white)
+![DevOps & SRE](https://img.shields.io/badge/DevOps%20%26%20SRE%20Practices-22c55e?style=for-the-badge&logo=gitops&logoColor=white)
 
 </div>
 
@@ -197,9 +195,6 @@ A script-based tool that parses application logs, flags anomalies, and sends rea
 </a>
 <a href="mailto:saigrandhi001@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="#">
-  <img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
