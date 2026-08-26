@@ -2,7 +2,6 @@
 Hi there! I'm Sai Bharath Grandhi 👋
 <br>🔭 Application Support Engineer with 4+ years of experience ensuring the high availability, stability, and reliability of business-critical applications.<br>🛠️ Incident Management, Root Cause Analysis (RCA), and cross-team troubleshooting in fast-paced, high-pressure environments.<br>🐧 Hands-on experience navigating Linux environments, log analysis (Dynatrace/Splunk/ELK), SQL/Databases, and shell scripting/Python to diagnose issues efficiently.<br>📈 Strong believer in proactive monitoring and observability—detecting and resolving potential bottlenecks before they impact end-users.<br>🌱 Expanding my skills into DevOps & SRE practices, Artificial Intelligence, AWS Cloud, Docker/Kubernetes, end-to-end technical perspective.<br>🤝 Enthusiastic about contributing to automation scripts, custom monitoring dashboards, and internal tooling that streamline IT operations.
 
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sai-bharath-grandhi-362662392/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/SaiGrandhi-001)
@@ -63,9 +62,6 @@ Hi there! I'm Sai Bharath Grandhi 👋
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=SaiGrandhi-001&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=SaiGrandhi-001&limit=5&theme=dark&combine_all_yearly_contributions=true)
