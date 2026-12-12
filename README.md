@@ -63,7 +63,7 @@ Hi there! I'm Sai Bharath Grandhi 👋
 ![](https://github-contributor-stats.vercel.app/api?username=SaiGrandhi-001&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sai-bharath-grandhi-362662392/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/sai-bharath-grandhi-362662392)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/SaiGrandhi-001)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saigrandhi001@gmail.com) 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/saibharathgrandhi/)
