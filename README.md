@@ -26,7 +26,7 @@ Hi there! I'm Sai Bharath Grandhi 👋
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=plastic&logo=kubernetes&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%23005571.svg?style=plastic&logo=elasticsearch&logoColor=white)
-![Logstash](https://img.shields.io/badge/logstash-%23005571.svg?style=plastic&logo=logstash&logoColor=white)
+![Logstash](https://img.shields.io/badge/logstash-%23?style=plastic&logo=logstash&logoColor=white)
 ![Kibana](https://img.shields.io/badge/kibana-%23005571.svg?style=plastic&logo=kibana&logoColor=white)
 ![Dynatrace](https://img.shields.io/badge/dynatrace-%23149BDB.svg?style=plastic&logo=dynatrace&logoColor=white)
 ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=plastic&logo=splunk&logoColor=white)
@@ -34,7 +34,7 @@ Hi there! I'm Sai Bharath Grandhi 👋
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=plastic&logo=Prometheus&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=plastic&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white)
+![GitLab](https://img.shields.io/badge/gitlab-%23181516.svg?style=plastic&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-%23000000.svg?style=plastic&logo=githubcopilot&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-%23D24939.svg?style=plastic&logo=jenkins&logoColor=white)
@@ -43,7 +43,7 @@ Hi there! I'm Sai Bharath Grandhi 👋
 ![PL/SQL](https://img.shields.io/badge/PL%2FSQL-%23F80000.svg?style=plastic&logo=oracle&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=plastic&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-%23172B4D.svg?style=plastic&logo=confluence&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white) 
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
 ![Data Science](https://img.shields.io/badge/Data_Science-%2300A98F.svg?style=plastic&logo=databricks&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-%23FF6F00.svg?style=plastic&logo=tensorflow&logoColor=white)
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=plastic&logo=powerbi&logoColor=black)
@@ -52,8 +52,8 @@ Hi there! I'm Sai Bharath Grandhi 👋
 ![Generative AI](https://img.shields.io/badge/Generative_AI-%238A2BE2.svg?style=plastic&logo=openai&logoColor=white)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SaiGrandhi-001&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=SaiGrandhi-001&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api?username=SaiGrandhi-001&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br>
+![](https://streak-stats.demolab.com/?user=SaiGrandhi-001&theme=dark&hide_border=false)<br>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=SaiGrandhi-001&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
@@ -63,9 +63,9 @@ Hi there! I'm Sai Bharath Grandhi 👋
 ![](https://github-contributor-stats.vercel.app/api?username=SaiGrandhi-001&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/sai-bharath-grandhi-362662392)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-bharath-grandhi-362662392)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/SaiGrandhi-001)
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saigrandhi001@gmail.com) 
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saigrandhi001@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/saibharathgrandhi/)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
